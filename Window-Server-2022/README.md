@@ -92,3 +92,9 @@ Successfully installed Windows Server 2022 Standard Evaluation in Oracle Virtual
 ## 9. Screenshots
 
 Screenshots documenting the installation and configuration process will be added to this folder.
+
+
+
+
+
+
